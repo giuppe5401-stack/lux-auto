@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[Nome Autosalone] • Auto selezionate, stile e affidabilità</title>
+  <meta name="description" content="Autosalone elegante e affidabile: auto selezionate, finanziamenti su misura, permuta e garanzia. Prenota un test drive oggi stesso.">
+  <meta name="keywords" content="autosalone, auto usate, auto nuove, finanziamenti auto, permuta, test drive, concessionario">
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="[Nome Autosalone] • Auto selezionate, stile e affidabilità">
+  <meta property="og:description" content="Autosalone elegante: selezione curata, finanziamenti trasparenti e assistenza dedicata.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="[Nome Autosalone] • Auto selezionate, stile e affidabilità">
+  <meta name="twitter:description" content="Scegli tra auto selezionate con garanzia. Prenota un test drive.">
+  <meta name="twitter:image" content="assets/img/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch.png">
+
+  <!-- PWA/Manifest (optional for future) -->
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Styles -->
+  <link rel="preload" href="assets/css/styles.css" as="style" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "[Nome Autosalone]",
+    "image": "https://example.com/assets/img/og-image.jpg",
+    "url": "https://example.com/",
+    "telephone": "+39 000 000 0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[Indirizzo]",
+      "addressLocality": "[Città]",
+      "postalCode": "00000",
+      "addressCountry": "IT"
+    },
+    "openingHours": "Mo-Sa 09:00-19:00",
+    "sameAs": [
+      "https://www.facebook.com/",
+      "https://www.instagram.com/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="[Nome Autosalone] logo" class="logo" />
+        <span class="brand-name">[Nome Autosalone]</span>
+      </div>
+      <nav aria-label="Principale">
+        <ul class="menu">
+          <li><a href="#inventario">Auto</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#finanziamenti">Finanziamenti</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary cta-header" href="#contatti">Prenota Test Drive</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Auto selezionate,<br><span class="accent">stile inconfondibile</span>.</h1>
+        <p>Una selezione curata di vetture con <strong>garanzia</strong>, <strong>trasparenza</strong> e <strong>assistenza dedicata</strong>. Scegli l’auto che ti rappresenta: al resto pensiamo noi.</p>
+        <div class="hero-actions">
+          <a href="#inventario" class="btn btn-primary">Vedi le auto</a>
+          <a href="#finanziamenti" class="btn btn-ghost">Scopri i finanziamenti</a>
+        </div>
+        <ul class="trust">
+          <li>✔ Garanzia 12+ mesi</li>
+          <li>✔ KM certificati</li>
+          <li>✔ Permuta usato</li>
+        </ul>
+      </div>
+      <div class="hero-media" role="img" aria-label="Vettura premium in showroom">
+        <img src="assets/img/hero-car.webp" alt="" loading="eager" decoding="async">
+        <div class="floating-card">
+          <span class="dot"></span>
+          <p>Nuovi arrivi ogni settimana</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="contenuto">
+    <!-- Highlights -->
+    <section class="highlights container" aria-label="Punti di forza">
+      <article class="hl-card">
+        <div class="icon">🚗</div>
+        <h3>Selezione curata</h3>
+        <p>Ogni auto è ispezionata e certificata. Niente sorprese, solo qualità.</p>
+      </article>
+      <article class="hl-card">
+        <div class="icon">🤝</div>
+        <h3>Permuta immediata</h3>
+        <p>Valutiamo il tuo usato al momento, con proposta chiara e senza vincoli.</p>
+      </article>
+      <article class="hl-card">
+        <div class="icon">💳</div>
+        <h3>Finanziamenti trasparenti</h3>
+        <p>Piani flessibili, TAN e TAEG chiari. Rate su misura per te.</p>
+      </article>
+      <article class="hl-card">
+        <div class="icon">🛡️</div>
+        <h3>Garanzia estesa</h3>
+        <p>Coperture fino a 36 mesi su motore, cambio e parti principali.</p>
+      </article>
+    </section>
+
+    <!-- Inventory -->
+    <section id="inventario" class="section container">
+      <div class="section-head">
+        <h2>Vetrina auto</h2>
+        <p class="muted">Esempi di schede prodotto (da completare):</p>
+      </div>
+      <div class="grid cars" id="cars-grid">
+        <!-- Car Card Template (to be injected or duplicated) -->
+        <article class="car-card" tabindex="0">
+          <div class="car-media">
+            <img src="assets/img/placeholder-car1.webp" alt="Placeholder vettura" loading="lazy" decoding="async">
+            <span class="badge">Nuovo arrivo</span>
+          </div>
+          <div class="car-body">
+            <h3>[Marca &amp; Modello] 2.0 TDI</h3>
+            <ul class="car-specs">
+              <li>Anno: 2021</li>
+              <li>KM: 34.500</li>
+              <li>Alimentazione: Diesel</li>
+              <li>Cambio: Automatico</li>
+            </ul>
+            <div class="car-cta">
+              <span class="price">€ 24.900</span>
+              <a class="btn btn-secondary" href="#contatti" aria-label="Richiedi informazioni su [Marca Modello]">Richiedi info</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" tabindex="0">
+          <div class="car-media">
+            <img src="assets/img/placeholder-car2.webp" alt="Placeholder vettura" loading="lazy" decoding="async">
+            <span class="badge badge-dark">Garantita</span>
+          </div>
+          <div class="car-body">
+            <h3>[Marca &amp; Modello] 1.4 Hybrid</h3>
+            <ul class="car-specs">
+              <li>Anno: 2022</li>
+              <li>KM: 12.800</li>
+              <li>Alimentazione: Ibrida</li>
+              <li>Cambio: Manuale</li>
+            </ul>
+            <div class="car-cta">
+              <span class="price">€ 21.500</span>
+              <a class="btn btn-secondary" href="#contatti">Prenota test drive</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" tabindex="0">
+          <div class="car-media">
+            <img src="assets/img/placeholder-car3.webp" alt="Placeholder vettura" loading="lazy" decoding="async">
+            <span class="badge">Unico proprietario</span>
+          </div>
+          <div class="car-body">
+            <h3>[Marca &amp; Modello] 1.0 Turbo</h3>
+            <ul class="car-specs">
+              <li>Anno: 2019</li>
+              <li>KM: 54.100</li>
+              <li>Alimentazione: Benzina</li>
+              <li>Cambio: Manuale</li>
+            </ul>
+            <div class="car-cta">
+              <span class="price">€ 13.900</span>
+              <a class="btn btn-secondary" href="#contatti">Richiedi info</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="center mt-24">
+        <a class="btn btn-outline" href="#" onclick="loadMore(event)">Carica altre auto</a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servizi" class="section container">
+      <div class="section-head">
+        <h2>Servizi</h2>
+        <p class="muted">Completeremo i dettagli in un secondo momento.</p>
+      </div>
+      <div class="grid services">
+        <article class="glass">
+          <h3>Acquisto &amp; Vendita</h3>
+          <p>Consulenza dedicata per trovare o vendere la tua auto con serenità.</p>
+        </article>
+        <article class="glass">
+          <h3>Permuta</h3>
+          <p>Valutazione trasparente e proposta d'acquisto senza impegno.</p>
+        </article>
+        <article class="glass">
+          <h3>Tagliandi &amp; Officina</h3>
+          <p>Partner selezionati per manutenzione e interventi in garanzia.</p>
+        </article>
+        <article class="glass">
+          <h3>Assicurazione</h3>
+          <p>Pacchetti RCA/Kasko su misura con compagnie affidabili.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Financing -->
+    <section id="finanziamenti" class="section container">
+      <div class="section-head">
+        <h2>Finanziamenti su misura</h2>
+        <p class="muted">Esempio indicativo (TAEG/TAN da definire):</p>
+      </div>
+      <div class="finance">
+        <form class="finance-form" onsubmit="return calcFinance(event)">
+          <label>
+            Prezzo vettura (€)
+            <input type="number" id="p" min="0" step="100" value="20000" required>
+          </label>
+          <label>
+            Anticipo (€)
+            <input type="number" id="a" min="0" step="100" value="2000" required>
+          </label>
+          <label>
+            Durata (mesi)
+            <input type="number" id="m" min="12" max="84" step="12" value="48" required>
+          </label>
+          <label>
+            TAN annuo (%)
+            <input type="number" id="tan" min="0" max="20" step="0.1" value="6.5" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Calcola rata</button>
+        </form>
+        <div class="finance-result" id="finance-result" aria-live="polite">
+          Inserisci i dati per simulare la rata.
+        </div>
+      </div>
+      <p class="micro">* I valori sono solo esemplificativi e non costituiscono offerta commerciale.</p>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>Dicono di noi</h2>
+        <p class="muted">Recensioni reali da clienti soddisfatti.</p>
+      </div>
+      <div class="reviews">
+        <figure class="review">
+          <blockquote>Servizio impeccabile e consegna rapidissima. Consigliatissimi.</blockquote>
+          <figcaption>— A. Rossi</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Auto perfetta, come descritta. Pratiche semplici e chiare.</blockquote>
+          <figcaption>— L. Bianchi</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>Professionalità e cortesia: la mia nuova auto è uno spettacolo.</blockquote>
+          <figcaption>— M. Verdi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contatti" class="section container contact">
+      <div class="contact-card">
+        <h2>Contatti</h2>
+        <p class="muted">Compila il form e ti richiamiamo entro 24 ore.</p>
+        <form name="contact" class="contact-form" method="post" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+          <label>Nome e cognome
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Telefono
+            <input type="tel" name="phone" autocomplete="tel">
+          </label>
+          <label>Messaggio
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Invia richiesta</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div class="glass info">
+          <h3>Showroom</h3>
+          <p>[Indirizzo], [CAP] [Città]</p>
+          <p>Tel: +39 000 000 0000</p>
+          <p>Email: info@example.com</p>
+          <a class="btn btn-ghost" href="https://maps.google.com" target="_blank" rel="noopener">Apri su Maps</a>
+        </div>
+        <div class="map" role="img" aria-label="Mappa showroom">
+          <img src="assets/img/map.webp" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> [Nome Autosalone]. P.IVA [00000000000]. Tutti i diritti riservati.</p>
+      <nav aria-label="Footer">
+        <a href="#" aria-label="Termini e condizioni">Termini</a>
+        <a href="#" aria-label="Privacy">Privacy</a>
+        <a href="#" aria-label="Cookie">Cookie</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Torna su" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script>window.BUILD_TIME="2025-09-16T20:50:29Z";</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
